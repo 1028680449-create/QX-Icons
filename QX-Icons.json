@@ -1,0 +1,130 @@
+{
+  "name": "QX Gradient Icons",
+  "description": "Quantumult X 渐变图标",
+  "icons": [
+    {
+      "name": "日常优选",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d00.png"
+    },
+    {
+      "name": "低倍率优选",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d01.png"
+    },
+    {
+      "name": "自动测速",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d02.png"
+    },
+    {
+      "name": "故障切换",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d03.png"
+    },
+    {
+      "name": "手选节点",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d04.png"
+    },
+    {
+      "name": "香港",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d05.png"
+    },
+    {
+      "name": "台湾",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d06.png"
+    },
+    {
+      "name": "日本",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d07.png"
+    },
+    {
+      "name": "新加坡",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d08.png"
+    },
+    {
+      "name": "美国",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d09.png"
+    },
+    {
+      "name": "赔钱",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d10.png"
+    },
+    {
+      "name": "一分",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d11.png"
+    },
+    {
+      "name": "魔戒",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d12.png"
+    },
+    {
+      "name": "八戒",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d13.png"
+    },
+    {
+      "name": "GPT候选",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d14.png"
+    },
+    {
+      "name": "Gemini候选",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d15.png"
+    },
+    {
+      "name": "低倍率",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d16.png"
+    },
+    {
+      "name": "视频下载",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d17.png"
+    },
+    {
+      "name": "默认代理",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d18.png"
+    },
+    {
+      "name": "广告过滤",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d19.png"
+    },
+    {
+      "name": "ChatGPT",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d20.png"
+    },
+    {
+      "name": "Gemini",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d21.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d22.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d23.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d24.png"
+    },
+    {
+      "name": "X",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d25.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d26.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d27.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d28.png"
+    },
+    {
+      "name": "Meta AI",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d29.png"
+    },
+    {
+      "name": "JavDB非日本",
+      "url": "https://raw.githubusercontent.com/1028680449-create/QX-Icons/main/Icons/d30.png"
+    }
+  ]
+}
